@@ -1,0 +1,8 @@
+[
+  {
+    "model": "gemini-pro",
+    "api_key": "AIzaSyAGfvoQij4sP3h6Sd_NuXI_t2bZDLw4g-c",
+    "api_type": "google",
+    "api_version": "v1beta"
+  }
+]
